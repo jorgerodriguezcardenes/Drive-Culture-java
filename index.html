@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRIVE CULTURE | Coches</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a class="logo">DRIVE<span>CULTURE</span></a>
+          <nav class="main-nav">
+            <a>Inicio</a>
+            <a>Galería</a>
+            <a>Nosotros</a>
+            <a>Contacto</a>
+        </nav>
+    </div>
+
+    </header>
+    <main>
+         <section class="hero" id="home">
+             <div class="hero-text">
+            <p class="small-title">Pasión por el motor</p>
+            <h1>NO SOLO CONDUZCAS.<br>Siente la carretera.</h1>
+            <p>Diseño, potencia y velocidad en un mismo lugar.</p>
+            <a class="button">Descubre los coches</a>
+        </div>
+        
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80" alt="Coche deportivo">
+        </div>
+        </section>
+    
+     <section class="section section-space" id="galeria">
+    <h2>Nuestra galería</h2>
+    <p>Gestiona nuestra colección de coches.</p>
+
+        
+    <div class="crud-container">
+        <h3 id="form-title">Añadir un coche</h3>
+
+        <form id="car-form">
+            <input type="hidden" id="car-id">
+
+            <input
+                type="text"
+                id="car-name"
+                placeholder="Nombre del coche"
+                required
+            >
+
+            <input
+                type="text"
+                id="car-brand"
+                placeholder="Marca"
+                required
+            >
+
+            <input
+                type="number"
+                id="car-price"
+                placeholder="Precio (€)"
+                min="0"
+                required
+            >
+
+            <button type="submit" id="save-button">
+                Añadir coche
+            </button>
+
+            <button type="button" id="cancel-button" hidden>
+                Cancelar edición
+            </button>
+        </form>
+    </div>
+
+   
+    <h3 class="list-title">Coches disponibles</h3>
+
+    <div class="car-gallery" id="car-list">
+       
+    </div>
+</section>
+
+        <section class="section about">
+            <h2>Sobre nosotros</h2>
+            <p>Nos apasionan los coches, su diseño y la tecnología que los hace únicos.</p>
+
+            <div class="features">
+                <article>
+                    <h3>Diseño</h3>
+                    <p>Estilo y personalidad.</p>
+                </article>
+                <article>
+                    <h3>Potencia</h3>
+                    <p>Ingeniería y rendimiento.</p>
+                </article>
+                <article>
+                    <h3>Libertad</h3>
+                    <p>La emoción de la carretera.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section experience">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=80" alt="Coche listo para la carretera">
+            <div>
+                <h2>Más que conducir</h2>
+                <p>Cada coche tiene su propia historia. Para nosotros, el motor es una forma de expresar creatividad, pasión y libertad.</p>
+                <aside>La carretera es parte de la aventura.</aside>
+            </div>
+        </section>
+
+        <section class="section contact">
+            <h2>DRIVE CULTURE</h2>
+            <p>Un espacio para los amantes del automóvil.</p>S
+          
+            <p></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>DRIVE CULTURE © 2026</p>
+        <p>Pasión por el motor.</p>
+    </footer>
+    <script src="js/crud.js"></script>
+</body>
+
+</html>
